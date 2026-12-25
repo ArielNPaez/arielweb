@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>arielweb | Hacé que encuentren tu negocio</title>
+  <meta name="description" content="Tu negocio merece ser encontrado. Páginas web, catálogos y soluciones digitales para comercios, emprendimientos y profesionales." />
+  <meta name="theme-color" content="#08294E" />
+
+  <!-- Vista previa para WhatsApp y redes (subí portada-arielweb.jpg 1200x630) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:title" content="arielweb | Webs y Catálogos por WhatsApp" />
+  <meta property="og:description" content="Menos mensajes sueltos, pedidos ordenados directo a tu celular. Mirá ejemplos reales." />
+  <meta property="og:url" content="https://arielnpaez.github.io/arielweb/" />
+  <meta property="og:image" content="https://arielnpaez.github.io/arielweb/portada-arielweb.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon SVG arielweb (legible en pestañas claras y oscuras) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2308294E'/%3E%3Cg transform='translate(6 8) scale(0.86)'%3E%3Cline x1='27' y1='26' x2='16.5' y2='22' stroke='%23F5B70A' stroke-width='4.5' stroke-linecap='round'/%3E%3Cline x1='33.5' y1='19' x2='29.5' y2='9.5' stroke='%23F5B70A' stroke-width='4.5' stroke-linecap='round'/%3E%3Cline x1='44' y1='19.5' x2='49.5' y2='10.5' stroke='%23F5B70A' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M36 24 L25.5 88.5 L37.5 84.5 L43.5 43 Z' fill='%23FFFFFF' stroke='%23FFFFFF' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M36 24 L84.5 65.5 L76 71.5 L43.5 43 Z' fill='%233B82F6' stroke='%233B82F6' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ccircle cx='51.2' cy='64' r='8' fill='%23F5B70A'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "arielweb",
+    "description": "Programación de páginas web y catálogos con pedidos por WhatsApp para comercios y profesionales.",
+    "areaServed": "AR",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ushuaia",
+      "addressRegion": "Tierra del Fuego",
+      "addressCountry": "AR"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Ariel Páez",
+      "jobTitle": "Programador Web"
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="./assets/styles.css">n
+</head>
+<body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+  <!-- BANNER DINÁMICO DESDE FOOTER DE CLIENTE (?ref=...) -->
+  <div class="ref-banner" id="ref-banner" role="region" aria-label="Bienvenida por recomendación">
+    <div class="container ref-inner">
+      <span id="ref-banner-text">¡Hola! Llegaste desde una web creada por arielweb.</span>
+      <div class="ref-actions">
+        <a id="ref-banner-cta" href="#trabajos" class="ref-cta">Consultar una igual</a>
+        <button type="button" class="ref-close" id="ref-close" aria-label="Cerrar aviso">×</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="site-header">
+    <div class="container nav-wrap">
+      <a href="#inicio" class="brand" aria-label="arielweb Inicio">
+        <svg class="aw-mark" width="38" height="38" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <g class="aw-rays">
+            <line x1="27" y1="26" x2="16.5" y2="22" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+            <line x1="33.5" y1="19" x2="29.5" y2="9.5" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+            <line x1="44" y1="19.5" x2="49.5" y2="10.5" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+          </g>
+          <g class="aw-body">
+            <path d="M36 24 L25.5 88.5 L37.5 84.5 L43.5 43 Z" fill="#08294E" stroke="#08294E" stroke-width="2.6" stroke-linejoin="round" />
+            <path d="M36 24 L84.5 65.5 L76 71.5 L43.5 43 Z" fill="#1547C8" stroke="#1547C8" stroke-width="2.6" stroke-linejoin="round" />
+            <circle class="aw-dot" cx="51.2" cy="64" r="7.8" fill="#F5B70A" />
+          </g>
+        </svg>
+        <span class="aw-wordmark"><strong>ariel</strong><span>web</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Menú principal">
+        <a href="#problemas">El problema</a>
+        <a href="#soluciones">Soluciones</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#elegir">Qué necesitás</a>
+        <a href="precios.html">Valores</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-presentation" id="presentation-toggle" aria-pressed="false">▶ Presentar</button>
+        <button type="button" class="btn-icon-ghost" data-open-share aria-label="Compartir esta página">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg>
+        </button>
+        <a href="#" data-wa-ariel="Hola Ariel, vi tu web arielweb y quiero hacer una consulta" target="_blank" rel="noopener noreferrer" class="btn-nav">WhatsApp</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#problemas">Problemas y soluciones</a>
+      <a href="#soluciones">Soluciones</a>
+      <a href="#seguridad">Cómo se cuida tu negocio</a>
+      <a href="#trabajos">Trabajos en vivo</a>
+      <a href="#elegir">Elegir qué me conviene</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="precios.html">Valores orientativos</a>
+      <button type="button" data-open-share>Compartir esta página</button>
+      <a href="#" data-wa-ariel="Hola Ariel, vi arielweb y quiero consultar por mi negocio" target="_blank" rel="noopener noreferrer" style="color: var(--green-dark);">Escribir por WhatsApp →</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- PORTADA CON SIMULADOR INTERACTIVO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><i class="eyebrow-dot"></i> Ariel Páez · Programador Web</span>
+          <h1>Si no te encuentran, <em>no te pueden elegir.</em></h1>
+          <p class="hero-lead">Ayudo a comercios, emprendimientos y profesionales a mostrar lo que hacen, responder dudas y recibir consultas desde un solo lugar. Vos te ocupás de tu negocio; yo desarrollo la solución digital.</p>
+
+          <div class="hero-actions">
+            <a href="#problemas" class="btn btn-primary">Ver qué puede estar pasando</a>
+            <a href="#trabajos" class="btn btn-outline">Explorar demostraciones</a>
+          </div>
+
+          <div class="hero-chips">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Ushuaia y remoto
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              Celular primero
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Sin tarjetas ni comisiones
+            </span>
+          </div>
+        </div>
+
+        <!-- DEMO EN VIVO INTERACTIVA -->
+        <div class="hero-stage" aria-label="Demo interactiva de un catálogo con WhatsApp">
+          <div class="float-badge fb-top">
+            <i>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </i>
+            Carga rápida
+          </div>
+
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <div class="sim-top">
+                <div class="sim-store"><i class="sim-dot"></i> Tu Negocio</div>
+                <span class="sim-hint">Probalo tocando +</span>
+              </div>
+              <div class="sim-body">
+                <div class="sim-item">
+                  <div class="sim-thumb t1" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  </div>
+                  <div class="sim-info">
+                    <strong>Producto A</strong>
+                    <span>$ 12.000</span>
+                  </div>
+                  <div class="sim-qty">
+                    <button type="button" data-sim="a" data-delta="-1" aria-label="Quitar Producto A">−</button>
+                    <span id="sim-qty-a">1</span>
+                    <button type="button" data-sim="a" data-delta="1" aria-label="Sumar Producto A">+</button>
+                  </div>
+                </div>
+
+                <div class="sim-item">
+                  <div class="sim-thumb t2" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/></svg>
+                  </div>
+                  <div class="sim-info">
+                    <strong>Combo B</strong>
+                    <span>$ 24.000</span>
+                  </div>
+                  <div class="sim-qty">
+                    <button type="button" data-sim="b" data-delta="-1" aria-label="Quitar Combo B">−</button>
+                    <span id="sim-qty-b">0</span>
+                    <button type="button" data-sim="b" data-delta="1" aria-label="Sumar Combo B">+</button>
+                  </div>
+                </div>
+
+                <div class="sim-preview-msg" aria-live="polite">
+                  <b>Mensaje que llega a tu WhatsApp:</b>
+                  <span id="sim-text">1x Producto A · Total: $12.000</span>
+                </div>
+
+                <button type="button" class="sim-send" id="sim-send">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  <span id="sim-btn-label">Quiero algo así para mí</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-badge fb-bottom">
+            <i>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+            </i>
+            0% comisión
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA INTERACTIVA: PROBLEMA -> SOLUCION EN FUNCIONAMIENTO -->
+    <section id="problemas" class="solution-lab-section">
+      <div class="container">
+        <div class="lab-heading reveal">
+          <span class="eyebrow"><i class="eyebrow-dot"></i> No te lo cuento: te lo muestro</span>
+          <h2>Lo que hoy le cuesta a tu cliente.<br><em>Lo que arielweb puede resolver.</em></h2>
+          <p>Elegí una situación y mirá cómo se transforma.</p>
+        </div>
+
+        <div class="lab-shell reveal">
+          <div class="lab-tabs" role="tablist" aria-label="Problemas y soluciones">
+            <button class="lab-tab active" type="button" role="tab" aria-selected="true" aria-controls="lab-panel" data-lab="find"><span>01</span><b>No te encuentran</b></button>
+            <button class="lab-tab" type="button" role="tab" aria-selected="false" aria-controls="lab-panel" data-lab="questions"><span>02</span><b>Preguntan lo mismo</b></button>
+            <button class="lab-tab" type="button" role="tab" aria-selected="false" aria-controls="lab-panel" data-lab="catalog"><span>03</span><b>No ven lo que ofrecés</b></button>
+            <button class="lab-tab" type="button" role="tab" aria-selected="false" aria-controls="lab-panel" data-lab="appointments"><span>04</span><b>Coordinar es difícil</b></button>
+            <button class="lab-tab" type="button" role="tab" aria-selected="false" aria-controls="lab-panel" data-lab="trust"><span>05</span><b>No transmitís tu valor</b></button>
+          </div>
+
+          <div class="lab-stage" id="lab-panel" role="tabpanel" aria-live="polite">
+            <div class="lab-copy">
+              <div class="lab-kicker"><span class="lab-live-dot"></span><span id="lab-index">SITUACIÓN 01 / 05</span></div>
+              <h3 id="lab-title">Te buscan, pero no encuentran información clara.</h3>
+              <p class="lab-problem" id="lab-problem">Tu negocio aparece mencionado, pero faltan datos para decidir: qué hacés, dónde estás o cómo contactarte.</p>
+              <div class="lab-arrow"><span>ARIELWEB LO TRANSFORMA</span><i>↓</i></div>
+              <div class="lab-solution"><span class="lab-check">✓</span><div><b id="lab-solution-title">Una página que reúne todo.</b><small id="lab-solution-text">Tu información principal, ubicación y contacto en un enlace fácil de compartir.</small></div></div>
+              <a class="btn btn-primary" href="#elegir">Quiero esta solución</a>
+            </div>
+
+            <div class="lab-demo-wrap">
+              <div class="lab-demo-top"><span class="lab-demo-label" id="lab-demo-label">ASÍ LO VIVE TU CLIENTE</span><span class="lab-demo-status"><i></i> DEMO INTERACTIVA</span></div>
+              <div class="lab-demo" id="lab-demo">
+                <!-- Escena 1: búsqueda local -> ficha digital -->
+                <div class="demo-scene scene-find active" data-scene="find">
+                  <div class="search-window demo-before">
+                    <div class="search-brand"><b>Buscar</b><span>⌕</span></div>
+                    <div class="search-query">🔎  negocio cerca de mí</div>
+                    <div class="search-result muted-result"><b>¿Este negocio?</b><small>Sin web · Datos incompletos</small><span class="skeleton-line"></span><span class="skeleton-line short"></span></div>
+                    <div class="search-result ghost-result"><b>Otro resultado</b><small>Información no disponible</small></div>
+                    <div class="demo-caption">El cliente sigue buscando…</div>
+                  </div>
+                  <div class="demo-transform">→</div>
+                  <div class="business-page demo-after">
+                    <div class="bp-cover"><span>NEGOCIO LOCAL</span><b>Tu negocio,<br>más cerca.</b><i>● ● ●</i></div>
+                    <div class="bp-content"><b>Tu Comercio</b><small>Productos · Servicios · Atención</small><div class="bp-pills"><span>⌖ Ubicación</span><span>◷ Horarios</span></div><div class="bp-cta">Consultar por WhatsApp ↗</div></div>
+                    <div class="demo-caption success-caption">Una dirección digital clara.</div>
+                  </div>
+                </div>
+
+                <!-- Escena 2: consultas repetidas -> centro de información -->
+                <div class="demo-scene scene-questions" data-scene="questions">
+                  <div class="chat-stack demo-before"><div class="chat-top"><i></i><b>WhatsApp</b><small>Consultas</small></div><div class="chat-bubble left">Hola, ¿qué horario tienen?</div><div class="chat-bubble left">¿Dónde están ubicados?</div><div class="chat-bubble left">¿Qué medios de pago aceptan?</div><div class="chat-bubble left">¿Me pasás los servicios?</div><div class="typing">••• <small>Esperando respuesta</small></div><div class="demo-caption">La misma conversación, todos los días.</div></div>
+                  <div class="demo-transform">→</div>
+                  <div class="info-card demo-after"><div class="info-head"><span class="info-logo">TN</span><div><b>Tu negocio</b><small>Información útil</small></div><span class="info-menu">☰</span></div><div class="info-row"><i>◷</i><span><b>Horarios</b><small>Lun. a sáb. · 9 a 20 h</small></span><strong>›</strong></div><div class="info-row"><i>⌖</i><span><b>Cómo llegar</b><small>Ver ubicación en el mapa</small></span><strong>›</strong></div><div class="info-row"><i>✧</i><span><b>Servicios</b><small>Conocé todo lo que hacemos</small></span><strong>›</strong></div><div class="demo-caption success-caption">Respuestas disponibles en un solo lugar.</div></div>
+                </div>
+
+                <!-- Escena 3: productos dispersos -> catálogo -->
+                <div class="demo-scene scene-catalog" data-scene="catalog">
+                  <div class="messy-board demo-before"><div class="messy-label">FOTOS EN EL CELULAR</div><div class="messy-photos"><i>📦</i><i>🪴</i><i>🧴</i><i>👟</i><i>🛍️</i><i>🎁</i></div><div class="messy-note">“¿Cuál era el precio?”</div><div class="demo-caption">Fotos y precios difíciles de mantener ordenados.</div></div>
+                  <div class="demo-transform">→</div>
+                  <div class="catalog-phone demo-after"><div class="catalog-head"><b>Catálogo</b><span>⌕ Buscar</span></div><div class="catalog-cats"><i>Todos</i><i>Novedades</i><i>Ofertas</i></div><div class="catalog-items"><div><span>🪴</span><b>Producto 01</b><small>$ 12.500</small></div><div><span>🧴</span><b>Producto 02</b><small>$ 8.900</small></div><div><span>📦</span><b>Producto 03</b><small>$ 15.000</small></div><div><span>🎁</span><b>Producto 04</b><small>$ 9.500</small></div></div><div class="catalog-order">＋ Armar pedido</div><div class="demo-caption success-caption">Productos ordenados y listos para consultar.</div></div>
+                </div>
+
+                <!-- Escena 4: agenda desordenada -> solicitud estructurada -->
+                <div class="demo-scene scene-appointments" data-scene="appointments">
+                  <div class="agenda-before demo-before"><div class="agenda-title">Mensajes para coordinar</div><div class="agenda-msg">“¿Tenés un turno?”</div><div class="agenda-msg">“¿Qué días atendés?”</div><div class="agenda-msg">“Te paso mis datos…”</div><div class="agenda-msg late">“¿Me confirmás?”</div><div class="demo-caption">Idas y vueltas para conseguir una consulta.</div></div>
+                  <div class="demo-transform">→</div>
+                  <div class="booking-card demo-after"><div class="booking-top"><b>Solicitar turno</b><small>Elegí cómo querés que te contactemos</small></div><label>Servicio <span>Consulta inicial</span></label><label>Día preferido <span>Elegir fecha　⌄</span></label><label>Tu nombre <span>Escribí tu nombre</span></label><div class="booking-cta">Enviar solicitud ↗</div><div class="demo-caption success-caption">Una consulta llega con los datos necesarios.</div></div>
+                </div>
+
+                <!-- Escena 5: perfil disperso -> portfolio profesional -->
+                <div class="demo-scene scene-trust" data-scene="trust">
+                  <div class="social-scatter demo-before"><div class="social-top">Publicaciones sueltas</div><div class="social-post"><span>📷</span><i><b>Trabajo terminado</b><small>Publicado hace meses</small></i></div><div class="social-post"><span>⭐</span><i><b>Recomendación de cliente</b><small>Perdida entre mensajes</small></i></div><div class="social-post"><span>🧰</span><i><b>Experiencia y servicios</b><small>En distintas publicaciones</small></i></div><div class="demo-caption">Tu experiencia no se ve de un vistazo.</div></div>
+                  <div class="demo-transform">→</div>
+                  <div class="portfolio-card demo-after"><div class="portfolio-hero"><span>PROFESIONAL / NEGOCIO</span><b>Calidad que<br>se puede ver.</b></div><div class="portfolio-stats"><div><b>+10</b><small>Años de experiencia</small></div><div><b>★ 5.0</b><small>Opiniones</small></div></div><div class="portfolio-work"><i>PROYECTO 01</i><i>PROYECTO 02</i><i>PROYECTO 03</i></div><div class="demo-caption success-caption">Un espacio propio que respalda tu trabajo.</div></div>
+                </div>
+              </div>
+              <div class="lab-controls"><button type="button" class="lab-prev" aria-label="Solución anterior">←</button><div class="lab-progress"><span class="active"></span><span></span><span></span><span></span><span></span></div><button type="button" class="lab-next" aria-label="Siguiente solución">→</button><button type="button" class="lab-play" aria-pressed="false">Ⅱ Pausar</button></div>
+            </div>
+          </div>
+          <div class="lab-foot"><span>Diseñado para comercios, emprendimientos y profesionales.</span><a href="#trabajos">Ver proyectos reales ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANTES VS DESPUÉS VISUAL -->
+    <section id="diferencia">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><i class="eyebrow-dot"></i> En un vistazo</span>
+          <h2>De mensajes sueltos a pedidos claros</h2>
+          <p>El cliente ve todo ordenado antes de escribirte.</p>
+        </div>
+
+        <div class="ba-switch-wrap">
+          <div class="ba-switch" role="group" aria-label="Cambiar vista">
+            <button type="button" class="active" data-ba="after">Con arielweb</button>
+            <button type="button" data-ba="before">Sin web</button>
+          </div>
+        </div>
+
+        <div class="ba-grid reveal">
+          <div class="ba-card ba-before ba-hidden-mobile" id="ba-before">
+            <div class="ba-head">
+              <span class="ba-pill">✕ Sin web</span>
+              <span class="ba-stat">Chat repetitivo</span>
+            </div>
+            <div class="ba-visual">
+              <div class="bubble">“Hola, ¿precio?” <span class="unread-dot">14</span></div>
+              <div class="bubble out">“Ahí busco la foto en galería…”</div>
+              <div class="bubble">“¿Tienen horario y envío?”</div>
+              <div class="bubble">“¿Qué más vendés?”</div>
+            </div>
+          </div>
+
+          <div class="ba-arrow" aria-hidden="true">
+            <span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+
+          <div class="ba-card ba-after" id="ba-after">
+            <div class="ba-head">
+              <span class="ba-pill">✓ Con arielweb</span>
+              <span class="ba-stat">Un solo enlace</span>
+            </div>
+            <div class="ba-visual">
+              <div class="clean-order">
+                <div class="co-row"><strong>Foto + precio</strong><span>Visible</span></div>
+                <div class="co-row"><strong>Horarios y mapa</strong><span>1 toque</span></div>
+                <div class="co-btn">Enviar pedido listo a WhatsApp →</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pillars-3 reveal">
+          <div class="pillar-card">
+            <div class="pillar-graphic" aria-hidden="true">
+              <i class="pg-box"></i>
+              <i class="pg-box"></i>
+              <i class="pg-box gold"></i>
+            </div>
+            <h3>Mostrás todo claro</h3>
+            <p>Catálogo, servicios, fotos y horarios en un enlace prolijo.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-graphic" aria-hidden="true">
+              <i class="pg-box dark"></i>
+              <i class="pg-box"></i>
+            </div>
+            <h3>Te encuentran fácil</h3>
+            <p>Ideal para la bio de Instagram, estados y Google.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-graphic" aria-hidden="true">
+              <i class="pg-box green"></i>
+              <i class="pg-box gold"></i>
+            </div>
+            <h3>Cerrás por WhatsApp</h3>
+            <p>Sin apps intermedias ni costos por cada venta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIAGRAMA DE SEGURIDAD -->
+    <section id="seguridad" class="alt-bg">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><i class="eyebrow-dot"></i> Tranquilidad</span>
+          <h2>Sin tarjetas ni datos bancarios en la web</h2>
+          <p>Así fluye cada compra: simple y con menos exposición.</p>
+        </div>
+
+        <div class="flow-diagram reveal">
+          <div class="flow-nodes">
+            <div class="flow-node">
+              <div class="flow-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/></svg>
+              </div>
+              <strong>1. Tu página</strong>
+              <span>Solo muestra fotos y precios</span>
+            </div>
+
+            <div class="flow-connector" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </div>
+
+            <div class="flow-node node-mid">
+              <div class="flow-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <strong>2. Tu WhatsApp</strong>
+              <span>Confirmás stock y total</span>
+            </div>
+
+            <div class="flow-connector" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </div>
+
+            <div class="flow-node node-end">
+              <div class="flow-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <strong>3. Tu cobro habitual</strong>
+              <span>Efectivo, transferencia o QR</span>
+            </div>
+          </div>
+
+          <div class="flow-badges">
+            <span class="safe-pill">✓ Sin claves bancarias guardadas</span>
+            <span class="safe-pill">✓ Menos riesgo de estafas o filtraciones</span>
+            <span class="safe-pill">✓ Cero comisiones por pedido</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTAFOLIO CON MINIATURAS VISUALES -->
+    <section id="trabajos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><i class="eyebrow-dot"></i> Trabajos reales</span>
+          <h2>Probalos como si fueras tu cliente</h2>
+          <p>Filtrá por rubro y abrí cada página en vivo.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar trabajos por rubro">
+          <button type="button" class="filter-btn active" data-filter="todos" aria-pressed="true">Todos (6)</button>
+          <button type="button" class="filter-btn" data-filter="comercio" aria-pressed="false">Comercios (3)</button>
+          <button type="button" class="filter-btn" data-filter="servicios" aria-pressed="false">Profesionales (2)</button>
+          <button type="button" class="filter-btn" data-filter="institucional" aria-pressed="false">Instituciones (1)</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. La Herencia -->
+          <article class="project-card reveal" data-category="comercio">
+            <div class="browser-top">
+              <span class="b-dots"><i></i><i></i><i></i></span>
+              <span class="b-url">la-herencia.github.io/recetasdefamilia</span>
+            </div>
+            <div class="ui-stage st-pizza" aria-hidden="true">
+              <div class="wire-bar">
+                <span class="wire-brand">La Herencia</span>
+                <span class="wire-tag">Catálogo</span>
+              </div>
+              <div class="wire-grid">
+                <div class="wire-tile"><small>Clásica</small><b>Lista p/ hornear</b></div>
+                <div class="wire-tile"><small>Especial</small><b>Pack x6</b></div>
+              </div>
+              <div class="wire-cta">Pedir por WhatsApp →</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <h3>La Herencia</h3>
+                <span class="project-badge">Marca + Catálogo</span>
+              </div>
+              <p>Identidad desde cero y pedidos armados para el celular.</p>
+              <div class="project-action">
+                <a href="https://la-herencia.github.io/recetasdefamilia/" target="_blank" rel="noopener noreferrer" class="btn-demo">Abrir página en vivo →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. El Electricista -->
+          <article class="project-card reveal" data-category="comercio">
+            <div class="browser-top">
+              <span class="b-dots"><i></i><i></i><i></i></span>
+              <span class="b-url" id="url-electricista">En etapa final</span>
+            </div>
+            <div class="ui-stage st-elec" aria-hidden="true">
+              <div class="wire-bar">
+                <span class="wire-brand">El Electricista</span>
+                <span class="wire-tag">Buscador</span>
+              </div>
+              <div class="wire-search">Buscar cable, LED, herramienta…</div>
+              <div class="wire-grid">
+                <div class="wire-tile"><b>Empresas</b></div>
+                <div class="wire-tile"><b>Electricistas</b></div>
+              </div>
+              <div class="wire-cta">Cotizar lista</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <h3>El Electricista</h3>
+                <span class="project-badge">Presupuestos</span>
+              </div>
+              <p>Catálogo con buscador que separa consultas por cliente.</p>
+              <div class="project-action">
+                <a id="link-electricista" href="#" data-wa-ariel="Hola Ariel, vi El Electricista en arielweb y me gustaría ver una demo" target="_blank" rel="noopener noreferrer" class="btn-demo btn-demo-pending">Pedir demo por WhatsApp</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Lidherma Ushuaia Skinhouse -->
+          <article class="project-card reveal" data-category="comercio">
+            <div class="browser-top">
+              <span class="b-dots"><i></i><i></i><i></i></span>
+              <span class="b-url" id="url-lidherma">En etapa final</span>
+            </div>
+            <div class="ui-stage st-skin" aria-hidden="true">
+              <div class="wire-bar">
+                <span class="wire-brand">Skinhouse</span>
+                <span class="wire-tag">Guía de piel</span>
+              </div>
+              <div class="wire-grid">
+                <div class="wire-tile"><small>Línea</small><b>Hidratación</b></div>
+                <div class="wire-tile"><small>Línea</small><b>Limpieza</b></div>
+              </div>
+              <div class="wire-cta">Consultar producto →</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <h3>Lidherma Ushuaia Skinhouse</h3>
+                <span class="project-badge">Catálogo</span>
+              </div>
+              <p>Filtros por línea y tipo de piel con derivación directa.</p>
+              <div class="project-action">
+                <a id="link-lidherma" href="#" data-wa-ariel="Hola Ariel, vi Lidherma Ushuaia Skinhouse en arielweb y me gustaría ver una demo" target="_blank" rel="noopener noreferrer" class="btn-demo btn-demo-pending">Pedir demo por WhatsApp</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Números Claros -->
+          <article class="project-card reveal" data-category="servicios">
+            <div class="browser-top">
+              <span class="b-dots"><i></i><i></i><i></i></span>
+              <span class="b-url">claudiojgodoy.github.io/numeros-claros</span>
+            </div>
+            <div class="ui-stage st-num" aria-hidden="true">
+              <div class="wire-bar">
+                <span class="wire-brand">Números Claros</span>
+                <span class="wire-tag">Casos</span>
+              </div>
+              <div class="wire-bars">
+                <i style="height: 45%"></i>
+                <i style="height: 68%"></i>
+                <i class="hi" style="height: 92%"></i>
+                <i class="gold" style="height: 78%"></i>
+              </div>
+              <div class="wire-search" style="text-align:center;color:#1D4ED8;font-weight:700;">Rentabilidad clara</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <h3>Números Claros</h3>
+                <span class="project-badge">Consultoría</span>
+              </div>
+              <p>Servicios y ejemplos simples para comercios locales.</p>
+              <div class="project-action">
+                <a href="https://claudiojgodoy.github.io/numeros-claros/" target="_blank" rel="noopener noreferrer" class="btn-demo">Abrir página en vivo →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Estudio Jurídico -->
+          <article class="project-card reveal" data-category="servicios">
+            <div class="browser-top">
+              <span class="b-dots"><i></i><i></i><i></i></span>
+              <span class="b-url">dramercedes.github.io/estudio</span>
+            </div>
+            <div class="ui-stage st-law" aria-hidden="true">
+              <div class="wire-bar">
+                <span class="wire-brand">Estudio Páez</span>
+                <span class="wire-tag">Turnos</span>
+              </div>
+              <div class="wire-grid">
+                <div class="wire-tile"><small>Área</small><b>Asesoría Civil</b></div>
+                <div class="wire-tile"><small>Área</small><b>Empresas</b></div>
+              </div>
+              <div class="wire-cta">Solicitar consulta</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <h3>Estudio Dra. Mercedes Páez</h3>
+                <span class="project-badge">Profesional</span>
+              </div>
+              <p>Presencia seria que respalda el estudio y ordena turnos.</p>
+              <div class="project-action">
+                <a href="https://dramercedes.github.io/estudio/" target="_blank" rel="noopener noreferrer" class="btn-demo">Abrir página en vivo →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Fundación Kiri Allichay -->
+          <article class="project-card reveal" data-category="institucional">
+            <div class="browser-top">
+              <span class="b-dots"><i></i><i></i><i></i></span>
+              <span class="b-url">arielnpaez.github.io/quiriallichay</span>
+            </div>
+            <div class="ui-stage st-ngo" aria-hidden="true">
+              <div class="wire-bar">
+                <span class="wire-brand">Kiri Allichay</span>
+                <span class="wire-tag">Talleres</span>
+              </div>
+              <div class="wire-grid">
+                <div class="wire-tile"><small>Historia</small><b>Comunidad</b></div>
+                <div class="wire-tile"><small>Agenda</small><b>Capacitaciones</b></div>
+              </div>
+              <div class="wire-cta">Ver actividades</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <h3>Fundación Kiri Allichay</h3>
+                <span class="project-badge">Institucional</span>
+              </div>
+              <p>Talleres, historia y contacto reunidos en un solo enlace.</p>
+              <div class="project-action">
+                <a href="https://arielnpaez.github.io/quiriallichay/" target="_blank" rel="noopener noreferrer" class="btn-demo">Abrir página en vivo →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTOR VISUAL DE 10 SEGUNDOS -->
+    <section id="elegir" class="alt-bg">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><i class="eyebrow-dot"></i> En 10 segundos</span>
+          <h2>Tocá lo que necesitás hoy</h2>
+        </div>
+
+        <div class="picker-grid reveal" role="group" aria-label="Elegir tipo de solución">
+          <button type="button" class="picker-card active" data-plan="catalogo">
+            <span class="picker-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+            </span>
+            <strong>Vendo productos</strong>
+            <span>Quiero pedidos ordenados</span>
+          </button>
+
+          <button type="button" class="picker-card" data-plan="puntual">
+            <span class="picker-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/></svg>
+            </span>
+            <strong>Ofrezco servicios</strong>
+            <span>Quiero dar confianza</span>
+          </button>
+
+          <button type="button" class="picker-card" data-plan="pack">
+            <span class="picker-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </span>
+            <strong>Todo junto</strong>
+            <span>Logo + web o catálogo</span>
+          </button>
+
+          <button type="button" class="picker-card" data-plan="logo">
+            <span class="picker-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+            </span>
+            <strong>Solo imagen</strong>
+            <span>Logo y colores fijos</span>
+          </button>
+        </div>
+
+        <div class="picker-result reveal" aria-live="polite">
+          <div class="pr-left">
+            <span class="pr-kicker">Opción ideal</span>
+            <h3 id="pr-title">Catálogo con WhatsApp</h3>
+            <div class="pr-tags" id="pr-tags">
+              <span>Fotos + precios</span>
+              <span>Buscador simple</span>
+              <span>Sin comisiones</span>
+            </div>
+          </div>
+
+          <div class="pr-price">
+            <small>Desde (ref. <span id="pr-usd">USD 260</span>)</small>
+            <strong>$<span id="pr-ars">424.000</span> <b>ARS</b></strong>
+          </div>
+
+          <div class="pr-actions">
+            <a id="pr-link" href="precios.html?plan=catalogo" class="btn btn-ghost-dark">Ver detalle</a>
+            <a id="pr-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Consultar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESO 4 PASOS -->
+    <section id="proceso">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><i class="eyebrow-dot"></i> Sin sorpresas</span>
+          <h2>Lista en 4 pasos</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="t-step">
+            <span class="t-num">1</span>
+            <h3>Charla breve</h3>
+            <p>10 minutos para ver qué vendés.</p>
+          </div>
+          <div class="t-step">
+            <span class="t-num">2</span>
+            <h3>Por escrito</h3>
+            <p>Precio final en pesos y plazos.</p>
+          </div>
+          <div class="t-step">
+            <span class="t-num">3</span>
+            <h3>Armado vivo</h3>
+            <p>La probás en tu celular y ajustamos.</p>
+          </div>
+          <div class="t-step">
+            <span class="t-num">4</span>
+            <h3>Publicada</h3>
+            <p>Tuya y lista para compartir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIÉN PROGRAMA (COMPACTO) -->
+    <section class="alt-bg">
+      <div class="container">
+        <div class="founder-card reveal">
+          <div class="photo-ring" id="photo-wrap">
+            <img id="profile-img" src="./assets/image/mi-foto.jpeg" alt="Ariel Páez, fundador de arielweb" loading="lazy" />
+            <div class="photo-fallback" aria-hidden="true">AP</div>
+          </div>
+          <div class="founder-info">
+            <h2>Ariel Páez</h2>
+            <div class="founder-role">Fundador y Programador · arielweb</div>
+            <p>Vengo del mostrador y las ventas. Por eso evito lo rebuscado: programo páginas livianas y directas que ahorran tiempo de atención.</p>
+            <div class="founder-pills">
+              <span>Trato directo</span>
+              <span>Código liviano</span>
+              <span>Ushuaia · Toda Argentina</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CIERRE -->
+    <section>
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2>¿Armamos la tuya?</h2>
+          <p>Pasame tu Instagram o contame qué hacés. Te respondo con una idea clara y sin compromiso.</p>
+          <div class="cta-actions">
+            <a href="#" data-wa-ariel="Hola Ariel, vi tu web arielweb y quiero una propuesta para mi negocio" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Hablar por WhatsApp</a>
+            <a href="precios.html" class="btn btn-ghost-dark">Ver valores →</a>
+          </div>
+        </div>
+
+        <div class="share-strip reveal">
+          <span>¿Conocés un comercio que necesite ordenar sus consultas?</span>
+          <button type="button" class="btn btn-outline" data-open-share>Compartir arielweb</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <a href="#inicio" class="footer-brand" aria-label="Volver arriba">
+        <svg class="aw-mark" width="28" height="28" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <g class="aw-rays">
+            <line x1="27" y1="26" x2="16.5" y2="22" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+            <line x1="33.5" y1="19" x2="29.5" y2="9.5" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+            <line x1="44" y1="19.5" x2="49.5" y2="10.5" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+          </g>
+          <g class="aw-body">
+            <path d="M36 24 L25.5 88.5 L37.5 84.5 L43.5 43 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" />
+            <path d="M36 24 L84.5 65.5 L76 71.5 L43.5 43 Z" fill="#3B82F6" stroke="#3B82F6" stroke-width="2.6" stroke-linejoin="round" />
+            <circle class="aw-dot" cx="51.2" cy="64" r="7.8" fill="#F5B70A" />
+          </g>
+        </svg>
+        <span class="footer-wordmark"><strong>ariel</strong><span>web</span></span>
+      </a>
+
+      <span>Ariel Páez · Ushuaia · Atención presencial y remota.</span>
+
+      <div class="footer-links">
+        <a href="#trabajos">Trabajos</a>
+        <a href="precios.html">Valores</a>
+        <button type="button" data-open-share>Compartir</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="presentation-bar" id="presentation-bar" aria-live="polite"><span>Modo presentación · arielweb</span><button type="button" id="presentation-exit">Salir de presentación ✕</button></div>
+
+  <!-- DOCK INFERIOR TABLET Y CELULAR -->
+  <nav class="dock" aria-label="Acceso rápido">
+    <a href="#inicio" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>
+      <span>Inicio</span>
+    </a>
+    <a href="#trabajos" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Trabajos</span>
+    </a>
+    <a href="precios.html" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20"/><path d="M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      <span>Valores</span>
+    </a>
+    <button type="button" class="dock-item" data-open-share>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg>
+      <span>Compartir</span>
+    </button>
+    <a href="#" data-wa-ariel="Hola Ariel, vi arielweb y quiero hacer una consulta" target="_blank" rel="noopener noreferrer" class="dock-item dock-wa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </nav>
+
+  <!-- MODAL COMPARTIR -->
+  <div class="modal-backdrop" id="share-modal" role="dialog" aria-modal="true" aria-labelledby="share-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="share-close" aria-label="Cerrar">×</button>
+      <h3 id="share-title">Compartir arielweb</h3>
+      <p>Recomendá o guardá el enlace directo.</p>
+
+      <div class="qr-box" id="qr-box">
+        <img id="qr-img" src="" alt="Código QR hacia arielweb" />
+      </div>
+
+      <div class="modal-actions">
+        <a id="share-wa-forward" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Enviar por WhatsApp</a>
+        <button type="button" id="share-copy" class="btn btn-outline">Copiar enlace</button>
+        <button type="button" id="share-native" class="btn btn-primary" style="display: none;">Más opciones</button>
+      </div>
+      <div class="copy-feedback" id="copy-feedback" aria-live="polite"></div>
+    </div>
+  </div>
+  <script src="./assets/script.js"></script>
+</body>
+</html>

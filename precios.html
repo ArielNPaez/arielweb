@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Valores Orientativos | arielweb</title>
+  <meta name="description" content="Valores claros en pesos argentinos con referencia en USD para páginas web, catálogos con WhatsApp y marca." />
+  <meta name="theme-color" content="#08294E" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:title" content="Valores Orientativos | arielweb" />
+  <meta property="og:description" content="Precios de referencia en pesos argentinos para comercios y profesionales." />
+  <meta property="og:url" content="https://arielnpaez.github.io/arielweb/precios.html" />
+
+  <!-- Favicon SVG arielweb -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2308294E'/%3E%3Cg transform='translate(6 8) scale(0.86)'%3E%3Cline x1='27' y1='26' x2='16.5' y2='22' stroke='%23F5B70A' stroke-width='4.5' stroke-linecap='round'/%3E%3Cline x1='33.5' y1='19' x2='29.5' y2='9.5' stroke='%23F5B70A' stroke-width='4.5' stroke-linecap='round'/%3E%3Cline x1='44' y1='19.5' x2='49.5' y2='10.5' stroke='%23F5B70A' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M36 24 L25.5 88.5 L37.5 84.5 L43.5 43 Z' fill='%23FFFFFF' stroke='%23FFFFFF' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M36 24 L84.5 65.5 L76 71.5 L43.5 43 Z' fill='%233B82F6' stroke='%233B82F6' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ccircle cx='51.2' cy='64' r='8' fill='%23F5B70A'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/precio/sub-styles.css">in
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Volver a arielweb">
+        <svg class="aw-mark" width="36" height="36" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <line x1="27" y1="26" x2="16.5" y2="22" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+          <line x1="33.5" y1="19" x2="29.5" y2="9.5" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+          <line x1="44" y1="19.5" x2="49.5" y2="10.5" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+          <path d="M36 24 L25.5 88.5 L37.5 84.5 L43.5 43 Z" fill="#08294E" stroke="#08294E" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M36 24 L84.5 65.5 L76 71.5 L43.5 43 Z" fill="#1547C8" stroke="#1547C8" stroke-width="2.6" stroke-linejoin="round" />
+          <circle cx="51.2" cy="64" r="7.8" fill="#F5B70A" />
+        </svg>
+        <span class="aw-wordmark"><strong>ariel</strong><span>web</span></span>
+      </a>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn-back">← Volver</a>
+        <a href="#" data-wa-ariel="Hola Ariel, vi los valores en arielweb y quiero consultar" target="_blank" rel="noopener noreferrer" class="btn-nav">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="intro">
+      <div class="container">
+        <span class="eyebrow"><i class="eyebrow-dot"></i> Valores de referencia</span>
+        <h1>Precios claros en pesos</h1>
+        <p>Referenciados en dólar oficial para no quedar desactualizados. El presupuesto final siempre se acuerda en ARS y por escrito.</p>
+
+        <div class="quick-pills">
+          <a href="#plan-logo" class="quick-pill">Imagen: <strong>$<span class="ars-calc" data-usd="100">163.000</span></strong></a>
+          <a href="#plan-puntual" class="quick-pill">Página: <strong>$<span class="ars-calc" data-usd="120">195.000</span> – $<span class="ars-calc" data-usd="220">358.000</span></strong></a>
+          <a href="#plan-catalogo" class="quick-pill">Catálogo: <strong>$<span class="ars-calc" data-usd="260">424.000</span></strong></a>
+          <a href="#plan-pack" class="quick-pill">Combo: <strong>$<span class="ars-calc" data-usd="330">538.000</span></strong></a>
+        </div>
+      </div>
+    </div>
+
+    <section id="planes">
+      <div class="container">
+        <div class="fx-bar">
+          <span>Cotización oficial usada: <strong>1 USD = $<span id="fx-rate">1.628,92</span> ARS</strong></span>
+          <span class="fx-status"><i class="fx-dot" id="fx-dot"></i> <span id="fx-status">Referencia al 20/12/2026</span></span>
+        </div>
+
+        <div class="grid-plans services-grid">
+          <!-- 1. Logo e imagen -->
+          <div class="card" id="plan-logo" data-plan-id="logo">
+            <span class="badge-rec">Tu opción recomendada</span>
+            <div>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+              </span>
+              <h3>Logo e imagen</h3>
+              <p class="card-sub">Estética pareja para redes y local.</p>
+              <ul class="card-list">
+                <li>Logo principal + variantes</li>
+                <li>Colores y tipografía</li>
+                <li>Archivos listos para usar</li>
+              </ul>
+            </div>
+            <div>
+              <div class="price-block">
+                <span class="from-label">Desde</span>
+                <div class="price-ars">$<span class="ars-calc" data-usd="100">163.000</span> <span class="currency">ARS</span></div>
+                <div class="price-usd">Ref. USD 100</div>
+              </div>
+              <a href="#" data-wa-ariel="Hola Ariel, quiero consultar por logo e imagen de marca" target="_blank" rel="noopener noreferrer" class="btn-card">Consultar logo</a>
+            </div>
+          </div>
+
+          <!-- 2. Página puntual -->
+          <div class="card" id="plan-puntual" data-plan-id="puntual">
+            <span class="badge-rec">Tu opción recomendada</span>
+            <div>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/></svg>
+              </span>
+              <h3>Página puntual</h3>
+              <p class="card-sub">Una vista clara directa a tu WhatsApp.</p>
+              <ul class="card-list">
+                <li>Adaptada a celular y PC</li>
+                <li>Mensaje claro de servicios</li>
+                <li>Botón directo a WhatsApp</li>
+              </ul>
+            </div>
+            <div>
+              <div class="price-block">
+                <span class="from-label">Desde</span>
+                <div class="price-ars">$<span class="ars-calc" data-usd="120">195.000</span> <span class="currency">ARS</span></div>
+                <div class="price-usd">Ref. USD 120</div>
+              </div>
+              <a href="#" data-wa-ariel="Hola Ariel, quiero consultar por una página puntual" target="_blank" rel="noopener noreferrer" class="btn-card">Consultar esta opción</a>
+            </div>
+          </div>
+
+          <!-- 3. Página completa -->
+          <div class="card" id="plan-completa" data-plan-id="completa">
+            <span class="badge-rec">Tu opción recomendada</span>
+            <div>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+              </span>
+              <h3>Página completa</h3>
+              <p class="card-sub">Varias secciones para tu negocio.</p>
+              <ul class="card-list">
+                <li>Servicios, galería y equipo</li>
+                <li>Mapa, horarios y contacto</li>
+                <li>Estructura escalable</li>
+              </ul>
+            </div>
+            <div>
+              <div class="price-block">
+                <span class="from-label">Desde</span>
+                <div class="price-ars">$<span class="ars-calc" data-usd="220">358.000</span> <span class="currency">ARS</span></div>
+                <div class="price-usd">Ref. USD 220</div>
+              </div>
+              <a href="#" data-wa-ariel="Hola Ariel, quiero consultar por una página completa" target="_blank" rel="noopener noreferrer" class="btn-card">Consultar esta opción</a>
+            </div>
+          </div>
+
+          <!-- 4. Catálogo WhatsApp -->
+          <div class="card featured" id="plan-catalogo" data-plan-id="catalogo">
+            <span class="badge-rec">Tu opción recomendada</span>
+            <span class="badge">Más elegida</span>
+            <div>
+              <span class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+              </span>
+              <h3>Catálogo WhatsApp</h3>
+              <p class="card-sub">Pedido armado sin comisiones.</p>
+              <ul class="card-list">
+                <li>30 a 50 productos iniciales</li>
+                <li>Buscador y categorías</li>
+                <li>Sin tarjetas ni pagos en web</li>
+              </ul>
+            </div>
+            <div>
+              <div class="price-block">
+                <span class="from-label">Desde</span>
+                <div class="price-ars">$<span class="ars-calc" data-usd="260">424.000</span> <span class="currency">ARS</span></div>
+                <div class="price-usd">Ref. USD 260</div>
+              </div>
+              <a href="#" data-wa-ariel="Hola Ariel, me interesa un catálogo con pedidos por WhatsApp" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Consultar catálogo</a>
+            </div>
+          </div>
+
+          <!-- 5. Combo Marca + Web -->
+          <div class="card card-span-2" id="plan-pack" data-plan-id="pack">
+            <span class="badge-rec">Tu opción recomendada</span>
+            <div class="wide-inner">
+              <div>
+                <span class="card-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                </span>
+                <h3>Combo Marca + Web o Catálogo</h3>
+                <p class="card-sub">Todo alineado desde el primer día.</p>
+                <ul class="card-list">
+                  <li>Logo, colores y estilo para redes</li>
+                  <li>Página de negocio o catálogo inicial</li>
+                  <li>Listo para compartir en WhatsApp e Instagram</li>
+                </ul>
+              </div>
+              <div class="wide-right">
+                <div class="price-block">
+                  <span class="from-label">Desde</span>
+                  <div class="price-ars">$<span class="ars-calc" data-usd="330">538.000</span> <span class="currency">ARS</span></div>
+                  <div class="price-usd">Ref. USD 330</div>
+                </div>
+                <a href="#" data-wa-ariel="Hola Ariel, me interesa el combo Marca + Web o Catálogo" target="_blank" rel="noopener noreferrer" class="btn-card">Consultar combo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="scope-strip">
+          <div class="scope-items">
+            <span class="scope-item ok"><i>✓</i> Presupuesto en ARS por escrito</span>
+            <span class="scope-item ok"><i>✓</i> Pedidos directo a WhatsApp</span>
+            <span class="scope-item ext"><i>•</i> Dominio “.com.ar” / “.com” aparte</span>
+          </div>
+          <a href="index.html#seguridad">Por qué no guardo tarjetas →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACOMPAÑAMIENTO OPCIONAL -->
+    <section id="mensual" class="alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i class="eyebrow-dot"></i> Opcional · Sin ataduras</span>
+          <h2>Acompañamiento mensual</h2>
+          <p>La web es tuya igual. Si querés delegar ajustes, elegís un plan y podés bajarlo cuando quieras.</p>
+        </div>
+
+        <div class="grid-plans">
+          <div class="card">
+            <div>
+              <h3>Esencial</h3>
+              <div class="price-block" style="border-top:none;padding-top:0.4rem;">
+                <div class="price-ars">$<span class="ars-calc" data-usd="20">33.000</span> <span class="currency">ARS / mes</span></div>
+                <div class="price-usd">Ref. USD 20 / mes</div>
+              </div>
+              <ul class="card-list" style="margin-bottom:0;">
+                <li>Revisión general</li>
+                <li>Actualizaciones preventivas</li>
+                <li>Copias de resguardo</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <h3>Profesional</h3>
+              <div class="price-block" style="border-top:none;padding-top:0.4rem;">
+                <div class="price-ars">$<span class="ars-calc" data-usd="35">57.000</span> <span class="currency">ARS / mes</span></div>
+                <div class="price-usd">Ref. USD 35 / mes</div>
+              </div>
+              <ul class="card-list" style="margin-bottom:0;">
+                <li>Todo lo de Esencial</li>
+                <li>Cambios de precios, fotos y textos</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <h3>Integral</h3>
+              <div class="price-block" style="border-top:none;padding-top:0.4rem;">
+                <div class="price-ars">$<span class="ars-calc" data-usd="60">98.000</span> <span class="currency">ARS / mes</span></div>
+                <div class="price-usd">Ref. USD 60 / mes</div>
+              </div>
+              <ul class="card-list" style="margin-bottom:0;">
+                <li>Todo lo de Profesional</li>
+                <li>Prioridad de respuesta</li>
+                <li>Mejoras mensuales reservadas</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-box">
+          <h2>¿Querés el número exacto?</h2>
+          <p>Contame qué necesitás y te armo una propuesta clara en pesos.</p>
+          <div class="cta-actions">
+            <a href="#" data-wa-ariel="Hola Ariel, quiero pedir un presupuesto en arielweb" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Pedir presupuesto</a>
+            <a href="index.html#trabajos" class="btn btn-ghost-dark">← Ver trabajos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <a href="index.html" class="footer-brand" aria-label="arielweb Inicio">
+        <svg class="aw-mark" width="26" height="26" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <line x1="27" y1="26" x2="16.5" y2="22" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+          <line x1="33.5" y1="19" x2="29.5" y2="9.5" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+          <line x1="44" y1="19.5" x2="49.5" y2="10.5" stroke="#F5B70A" stroke-width="4.6" stroke-linecap="round" />
+          <path d="M36 24 L25.5 88.5 L37.5 84.5 L43.5 43 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M36 24 L84.5 65.5 L76 71.5 L43.5 43 Z" fill="#3B82F6" stroke="#3B82F6" stroke-width="2.6" stroke-linejoin="round" />
+          <circle cx="51.2" cy="64" r="7.8" fill="#F5B70A" />
+        </svg>
+        <span class="footer-wordmark"><strong>ariel</strong><span>web</span></span>
+      </a>
+      <p>Ariel Páez · Ushuaia · Atención presencial y remota.</p>
+    </div>
+  </footer>
+
+  <nav class="dock" aria-label="Acceso rápido">
+    <a href="index.html" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+      <span>Inicio</span>
+    </a>
+    <a href="#planes" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20"/><path d="M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      <span>Planes</span>
+    </a>
+    <a href="#mensual" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span>Mensual</span>
+    </a>
+    <a href="#" data-wa-ariel="Hola Ariel, vi los precios en arielweb y quiero consultar" target="_blank" rel="noopener noreferrer" class="dock-item dock-wa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </nav>
+  <script src="./assets/precio/sub-script.js"></script>
+</body>
+</html>
