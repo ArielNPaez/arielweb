@@ -2,7 +2,7 @@
       "use strict";
 
       const CONFIG = {
-        whatsapp: "5492901000000", // Tu número real (sin + ni espacios)
+        whatsapp: "5493815454742", // Tu número real (sin + ni espacios)
         fallbackRate: 1628.92,     // Referencia USD/ARS tomada de tu precios.html (20/12/2026)
         fallbackDate: "20/12/2026"
       };
